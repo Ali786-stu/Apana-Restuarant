@@ -1,24 +1,53 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { useEffect } from "react";
+import { twConfig, inlineStyle, bodyMarkup, mainScript } from "@/lib/apana-html";
 
-// No head() here: the home route inherits title/description/og/twitter from
-// __root.tsx, and ships no og:image so serve-time hosting can inject the
-// project's social preview (explicit og:image or latest screenshot).
 export const Route = createFileRoute("/")({
-  component: Index,
+  head: () => ({
+    meta: [
+      { title: "Apana Restaurant — Authentic Biryani & Royal Indian Cuisine" },
+      {
+        name: "description",
+        content:
+          "Apana Restaurant serves authentic Hyderabadi biryani, tandoori specialties, kebabs and royal Indian non-veg cuisine. Dine in, order online, or reserve your table.",
+      },
+      { property: "og:title", content: "Apana Restaurant — Authentic Biryani & Royal Indian Cuisine" },
+      { property: "og:description", content: "Authentic Biryani. Royal Taste." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+    ],
+    links: [
+      { rel: "preconnect", href: "https://fonts.googleapis.com" },
+      { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
+      {
+        rel: "stylesheet",
+        href: "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap",
+      },
+    ],
+    scripts: [
+      // Tailwind config MUST be set before the CDN evaluates it.
+      { children: twConfig },
+      { src: "https://cdn.tailwindcss.com" },
+    ],
+  }),
+  component: ApanaPage,
 });
 
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
-function Index() {
+function ApanaPage() {
+  useEffect(() => {
+    // Execute the site's imperative JS (menu render, IO, carousel, etc.)
+    // after the markup mounts. Wrapped in a function to isolate scope.
+    try {
+      new Function(mainScript)();
+    } catch (err) {
+      console.error("Apana site script failed:", err);
+    }
+  }, []);
+
   return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
-    </div>
+    <>
+      <style dangerouslySetInnerHTML={{ __html: inlineStyle }} />
+      <div dangerouslySetInnerHTML={{ __html: bodyMarkup }} />
+    </>
   );
 }
