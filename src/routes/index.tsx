@@ -12,7 +12,7 @@ export const Route = createFileRoute("/")({
           "Apana Restaurant serves authentic Hyderabadi biryani, tandoori specialties, kebabs and royal Indian non-veg cuisine. Dine in, order online, or reserve your table.",
       },
       { property: "og:title", content: "Apana Restaurant — Authentic Biryani & Royal Indian Cuisine" },
-      { property: "og:description", content: "Authentic Biryani. Royal Taste." },
+      { property: "og:description", content: "Apana Restaurant serves authentic Hyderabadi biryani, tandoori specialties, kebabs and royal Indian non-veg cuisine. Dine in, order online, or reserve your table." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],

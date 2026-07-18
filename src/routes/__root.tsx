@@ -77,14 +77,18 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lovable App" },
-      { name: "description", content: "Lovable Generated Project" },
+      { title: "Apana Restaurant — Authentic Biryani & Royal Indian Cuisine" },
+      { name: "description", content: "Apana Restaurant serves authentic Hyderabadi biryani, tandoori specialties, kebabs and royal Indian non-veg cuisine. Dine in, order online, or reserve your table." },
       { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Lovable App" },
-      { property: "og:description", content: "Lovable Generated Project" },
+      { property: "og:title", content: "Apana Restaurant — Authentic Biryani & Royal Indian Cuisine" },
+      { property: "og:description", content: "Apana Restaurant serves authentic Hyderabadi biryani, tandoori specialties, kebabs and royal Indian non-veg cuisine. Dine in, order online, or reserve your table." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:site", content: "@Lovable" },
+      { name: "twitter:title", content: "Apana Restaurant — Authentic Biryani & Royal Indian Cuisine" },
+      { name: "twitter:description", content: "Apana Restaurant serves authentic Hyderabadi biryani, tandoori specialties, kebabs and royal Indian non-veg cuisine. Dine in, order online, or reserve your table." },
+      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/42a61d33-124a-488b-8f89-777e5322003e/id-preview-2848d15b--fae03ac8-17a1-40b9-a10d-3def8e9b698d.lovable.app-1784349269719.png" },
+      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/42a61d33-124a-488b-8f89-777e5322003e/id-preview-2848d15b--fae03ac8-17a1-40b9-a10d-3def8e9b698d.lovable.app-1784349269719.png" },
     ],
     links: [
       {
