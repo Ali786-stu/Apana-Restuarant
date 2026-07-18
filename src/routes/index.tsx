@@ -42,6 +42,11 @@ function ApanaPage() {
     } catch (err) {
       console.error("Apana site script failed:", err);
     }
+    // The site's script hides the preloader on window 'load', which may have
+    // already fired inside the SPA. Ensure it hides regardless.
+    setTimeout(() => {
+      document.getElementById("preloader")?.classList.add("hidden");
+    }, 400);
   }, []);
 
   return (
