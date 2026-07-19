@@ -5,14 +5,14 @@ import { twConfig, inlineStyle, bodyMarkup, mainScript } from "@/lib/apana-html"
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Apana Restaurant — Authentic Biryani & Royal Indian Cuisine" },
+      { title: "AR Restaurant — Royal Biryani, North Indian & Chinese in Kushinagar" },
       {
         name: "description",
         content:
-          "Apana Restaurant serves authentic Hyderabadi biryani, tandoori specialties, kebabs and royal Indian non-veg cuisine. Dine in, order online, or reserve your table.",
+          "AR Restaurant, Kushinagar — Royal biryani, authentic North Indian and sizzling Chinese. Good Food · Good Mood. Order on WhatsApp +91 77859 80243.",
       },
-      { property: "og:title", content: "Apana Restaurant — Authentic Biryani & Royal Indian Cuisine" },
-      { property: "og:description", content: "Apana Restaurant serves authentic Hyderabadi biryani, tandoori specialties, kebabs and royal Indian non-veg cuisine. Dine in, order online, or reserve your table." },
+      { property: "og:title", content: "AR Restaurant — Royal Biryani, North Indian & Chinese" },
+      { property: "og:description", content: "Royal biryani, kebabs, curries and Chinese in Kushinagar. Good Food · Good Mood." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
@@ -21,7 +21,7 @@ export const Route = createFileRoute("/")({
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
       {
         rel: "stylesheet",
-        href: "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap",
+        href: "https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@300;400;500;600;700&display=swap",
       },
     ],
     scripts: [
