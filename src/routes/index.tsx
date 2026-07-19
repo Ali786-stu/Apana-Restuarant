@@ -11,8 +11,8 @@ export const Route = createFileRoute("/")({
         content:
           "AR Restaurant, Kushinagar — Royal biryani, authentic North Indian and sizzling Chinese. Good Food · Good Mood. Order on WhatsApp +91 77859 80243.",
       },
-      { property: "og:title", content: "AR Restaurant — Royal Biryani, North Indian & Chinese" },
-      { property: "og:description", content: "Royal biryani, kebabs, curries and Chinese in Kushinagar. Good Food · Good Mood." },
+      { property: "og:title", content: "AR Restaurant — Royal Biryani, North Indian & Chinese in Kushinagar" },
+      { property: "og:description", content: "AR Restaurant, Kushinagar — Royal biryani, authentic North Indian and sizzling Chinese. Good Food · Good Mood. Order on WhatsApp +91 77859 80243." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
