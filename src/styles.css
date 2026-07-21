@@ -173,3 +173,53 @@
   --font-serif: "Cormorant Garamond", serif;
   --font-sans: "Inter", sans-serif;
 }
+
+/* Custom Cursor */
+@media (pointer: fine) {
+  body, a, button, input, textarea, select {
+    cursor: none !important;
+  }
+  
+  #custom-cursor {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 32px;
+    height: 32px;
+    border: 2px solid #D4AF37; /* gold */
+    border-radius: 50%;
+    pointer-events: none;
+    transform: translate(-50%, -50%);
+    z-index: 9998;
+    transition: width 0.3s, height 0.3s, border-color 0.3s, background-color 0.3s, filter 0.3s, opacity 0.3s;
+  }
+  
+  #custom-cursor-dot {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 6px;
+    height: 6px;
+    background-color: #D4AF37; /* gold */
+    border-radius: 50%;
+    pointer-events: none;
+    transform: translate(-50%, -50%);
+    z-index: 9999;
+  }
+  
+  #custom-cursor.hovering {
+    width: 60px;
+    height: 60px;
+    border-color: transparent;
+    background: linear-gradient(45deg, #ff0000, #ff7300, #fffb00, #48ff00, #00ffd5, #002bff, #7a00ff, #ff00c8, #ff0000);
+    background-size: 400%;
+    animation: cursorGlowing 2s linear infinite;
+    opacity: 0.6;
+    filter: blur(4px);
+  }
+  
+  @keyframes cursorGlowing {
+    0% { background-position: 0 0; }
+    100% { background-position: 400% 0; }
+  }
+}
