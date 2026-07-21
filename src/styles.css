@@ -142,3 +142,34 @@
     color: var(--color-foreground);
   }
 }
+
+@theme {
+  --color-gold-50: #fdf9ec;
+  --color-gold-100: #faf0c8;
+  --color-gold-200: #f5e28d;
+  --color-gold-300: #eecd52;
+  --color-gold-400: #e6b82f;
+  --color-gold-500: #d4af37;
+  --color-gold: #d4af37;
+  --color-gold-600: #b8912a;
+  --color-gold-700: #8c6b1f;
+  --color-gold-800: #5c4614;
+  --color-gold-900: #3a2c0c;
+
+  --color-ruby-400: #e64545;
+  --color-ruby-500: #c62828;
+  --color-ruby: #b22222;
+  --color-ruby-600: #8f1a1a;
+  --color-ruby-700: #5c0f0f;
+
+  --color-ink-400: #262626;
+  --color-ink-500: #1e1e1e;
+  --color-ink-600: #171717;
+  --color-ink-700: #111111;
+  --color-ink-800: #0a0a0a;
+  --color-ink-900: #050505;
+
+  --font-display: "Playfair Display", serif;
+  --font-serif: "Cormorant Garamond", serif;
+  --font-sans: "Inter", sans-serif;
+}
