@@ -176,7 +176,7 @@
 
 /* Custom Cursor */
 @media (pointer: fine) {
-  body, a, button, input, textarea, select {
+  html, body, a, button, input, textarea, select, .dish-card, .feature-card, .pill {
     cursor: none !important;
   }
   
@@ -191,7 +191,7 @@
     pointer-events: none;
     transform: translate(-50%, -50%);
     z-index: 9998;
-    transition: width 0.3s, height 0.3s, border-color 0.3s, background-color 0.3s, filter 0.3s, opacity 0.3s;
+    transition: width 0.3s, height 0.3s, border-color 0.3s, background-color 0.3s, filter 0.3s, opacity 0.2s;
   }
   
   #custom-cursor-dot {
@@ -205,6 +205,7 @@
     pointer-events: none;
     transform: translate(-50%, -50%);
     z-index: 9999;
+    transition: opacity 0.2s;
   }
   
   #custom-cursor.hovering {
